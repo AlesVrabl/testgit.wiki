@@ -7,7 +7,7 @@
 Kategorijo(glasba,šport,ostalo),lokacijo,izvajalca,zvrst,žnrt,čas, ter če gledamo šport tudi na različne lige.
 * Ponuja pa nam tudi enostavni nakup kart za razne dogodke.
 ## Toraj zakaj izbrati ravno nas?
-Ker z obsegom pokrivamo celo slovenijo.
-Ker cenimo vaše mnenje
-Ker lahko kot organizator promovirate svoje dogodke pri nas
-Ter zaradi enostavnega nakupa vstopnic.
+1. Ker z obsegom pokrivamo celo slovenijo.
+1. Ker cenimo vaše mnenje
+1. Ker lahko kot organizator promovirate svoje dogodke pri nas
+1. Ter zaradi enostavnega nakupa vstopnic.
